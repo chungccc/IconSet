@@ -29,6 +29,20 @@ A personal icon collection designed to enhance the visual appearance of proxy co
 - 图标集索引：[chungccicon.json](https://github.com/chungccc/IconSet/blob/main/chungccicon.json)
 - Raw JSON：[chungccicon.json（Raw）](https://raw.githubusercontent.com/chungccc/IconSet/main/chungccicon.json)
 
+## 🚀 Stash 一键导入
+
+<p align="center">
+  <a href="https://link.stash.ws/install-icon-set/raw.githubusercontent.com/chungccc/IconSet/main/chungccicon.json">
+    <strong>📲 点击此处，一键导入 Stash 图标集</strong>
+  </a>
+</p>
+
+在 iPhone 或 iPad 上点击上方链接，即可跳转至 Stash 并导入图标集。
+
+- **一键导入：** [Install IconSet for Stash](https://link.stash.ws/install-icon-set/raw.githubusercontent.com/chungccc/IconSet/main/chungccicon.json)
+- **配置文件：** [chungccicon.json（Raw）](https://raw.githubusercontent.com/chungccc/IconSet/main/chungccicon.json)
+
+
 ## 版权声明
 
 - 本项目所收录的图标均来源于互联网公开资源，版权及相关知识产权归原作者或原版权持有人所有。
