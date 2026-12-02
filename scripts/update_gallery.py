@@ -97,7 +97,19 @@ def main():
     if start > end:
         raise ValueError("README.md gallery markers are in the wrong order")
 
-    gallery = "\n\n" + build_gallery(icons) + "\n\n"
+    icon_count = sum(
+    1 for icon in icons
+    if isinstance(icon, dict)
+    and str(icon.get("name", "")).strip()
+    and str(icon.get("url", "")).strip()
+)
+
+gallery = (
+    "\n\n"
+    f'<p align="center"><strong>已收集图标：{icon_count} 个</strong></p>\n\n'
+    + build_gallery(icons)
+    + "\n\n"
+)
 
     updated = readme[:start] + gallery + readme[end:]
 
