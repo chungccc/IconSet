@@ -43,7 +43,8 @@ A personal icon collection designed to enhance the visual appearance of proxy co
 
 <!-- ICON-GALLERY:START -->
 
-<p align="center"><strong>已收集图标：115 个</strong></p>
+<h2 align="center">115</h2>
+<p align="center"><sub>ICONS COLLECTED</sub></p>
 
 <table align="center">
   <tbody>
