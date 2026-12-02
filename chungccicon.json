@@ -39,6 +39,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airasia.png"
     },
     {
+      "name": "alibabacloud",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/alibabacloud.png"
+    },
+    {
       "name": "amazonprime",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/amazonprime.png"
     },
@@ -105,6 +109,10 @@
     {
       "name": "dominos",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/dominos.png"
+    },
+    {
+      "name": "doubao",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/doubao.png"
     },
     {
       "name": "download",
@@ -259,6 +267,14 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/messenger.png"
     },
     {
+      "name": "meta",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/meta.png"
+    },
+    {
+      "name": "meta2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/meta2.png"
+    },
+    {
       "name": "microsoft-256px",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/microsoft-256px.png"
     },
@@ -339,6 +355,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/riotgames.png"
     },
     {
+      "name": "rog",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/rog.png"
+    },
+    {
       "name": "router",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/router.png"
     },
@@ -357,6 +377,10 @@
     {
       "name": "softbank",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/softbank.png"
+    },
+    {
+      "name": "sony",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/sony.png"
     },
     {
       "name": "speedtest",
@@ -393,6 +417,10 @@
     {
       "name": "tmdb",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/tmdb.png"
+    },
+    {
+      "name": "tvb",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/tvb.png"
     },
     {
       "name": "twitch",
