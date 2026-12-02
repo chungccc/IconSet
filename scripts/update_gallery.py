@@ -74,6 +74,7 @@ def build_gallery(icons):
     )
 
 
+
 def main():
     data = json.loads(JSON_FILE.read_text(encoding="utf-8"))
     icons = data.get("icons", [])
@@ -98,26 +99,27 @@ def main():
         raise ValueError("README.md gallery markers are in the wrong order")
 
     icon_count = sum(
-    1 for icon in icons
-    if isinstance(icon, dict)
-    and str(icon.get("name", "")).strip()
-    and str(icon.get("url", "")).strip()
-)
+        1 for icon in icons
+        if isinstance(icon, dict)
+        and str(icon.get("name", "")).strip()
+        and str(icon.get("url", "")).strip()
+    )
 
-gallery = (
-    "\n\n"
-    f'<p align="center"><strong>已收集图标：{icon_count} 个</strong></p>\n\n'
-    + build_gallery(icons)
-    + "\n\n"
-)
+    gallery = (
+        "\n\n"
+        f'<p align="center"><strong>已收集图标：{icon_count} 个</strong></p>\n\n'
+        + build_gallery(icons)
+        + "\n\n"
+    )
 
     updated = readme[:start] + gallery + readme[end:]
 
     if updated != readme:
         README_FILE.write_text(updated, encoding="utf-8")
 
-    print(f"Updated README.md gallery: {len(icons)} icons")
+    print(f"Updated README.md gallery: {icon_count} icons")
 
 
 if __name__ == "__main__":
     main()
+
