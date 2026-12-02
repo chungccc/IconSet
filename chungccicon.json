@@ -63,6 +63,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/bing.png"
     },
     {
+      "name": "burgerking",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/burgerking.png"
+    },
+    {
       "name": "bytedance",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/bytedance.png"
     },
@@ -79,6 +83,14 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/cloudflare.png"
     },
     {
+      "name": "cnn",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/cnn.png"
+    },
+    {
+      "name": "cocacola",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/cocacola.png"
+    },
+    {
       "name": "ct",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/ct.png"
     },
@@ -89,6 +101,10 @@
     {
       "name": "discord2",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/discord2.png"
+    },
+    {
+      "name": "dominos",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/dominos.png"
     },
     {
       "name": "download",
@@ -163,6 +179,14 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/hawaiian-airlines.png"
     },
     {
+      "name": "hbo",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/hbo.png"
+    },
+    {
+      "name": "hbomax",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/hbomax.png"
+    },
+    {
       "name": "heart",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/heart.png"
     },
@@ -207,6 +231,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/japanairlines.png"
     },
     {
+      "name": "kfc",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/kfc.png"
+    },
+    {
       "name": "lcb",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/lcb.png"
     },
@@ -223,6 +251,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/marantz.png"
     },
     {
+      "name": "mcdonalds",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/mcdonalds.png"
+    },
+    {
       "name": "messenger",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/messenger.png"
     },
@@ -235,8 +267,16 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/netflix-256px.png"
     },
     {
+      "name": "newyorktimes",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/newyorktimes.png"
+    },
+    {
       "name": "ntt",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/ntt.png"
+    },
+    {
+      "name": "nvidia",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/nvidia.png"
     },
     {
       "name": "openai-chatgpt-256px",
@@ -291,6 +331,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/relay2.png"
     },
     {
+      "name": "reuters",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/reuters.png"
+    },
+    {
       "name": "riotgames",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/riotgames.png"
     },
@@ -323,12 +367,20 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/spotify-256px.png"
     },
     {
+      "name": "starbucks",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/starbucks.png"
+    },
+    {
       "name": "steam-256px",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/steam-256px.png"
     },
     {
       "name": "telegram-256px",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telegram-256px.png"
+    },
+    {
+      "name": "thewashingtonpost",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/thewashingtonpost.png"
     },
     {
       "name": "threads",
@@ -349,6 +401,10 @@
     {
       "name": "twitter",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/twitter.png"
+    },
+    {
+      "name": "ubereats",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/ubereats.png"
     },
     {
       "name": "united-airlines",
@@ -385,6 +441,10 @@
     {
       "name": "x",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/x.png"
+    },
+    {
+      "name": "xbox",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/xbox.png"
     },
     {
       "name": "xiaohongshu",
