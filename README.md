@@ -13,23 +13,22 @@ A personal icon collection designed to enhance the visual appearance of proxy co
 - **图片资源**：存放各类服务、平台及自定义用途的图标。
 - **`icon/`**：其他图标资源目录。
 
-## 🖼️ 图标分类
+## **图标分类**
 
-本项目收录的图标包括但不限于：
+| 分类 | 收录内容示例 |
+|---|---|
+| 社交媒体与通讯 | Instagram、Facebook、Telegram、WhatsApp、Discord、X、Threads、微信、微博、小红书 |
+| AI 与开发工具 | ChatGPT、Claude、Gemini、Grok、GitHub、VS Code |
+| 流媒体与影音 | Netflix、YouTube、HBO、Prime Video、Apple TV、Spotify、Twitch、IMDb、TMDB |
+| 科技与互联网服务 | Google、Microsoft、Cloudflare、AWS、GCP、NVIDIA、OpenWrt |
+| 电子商务与支付 | Amazon、PayPal、Uber Eats |
+| 游戏与游戏平台 | Steam、Xbox、PlayStation、Riot Games |
+| 新闻与媒体 | CNN、Reuters、The New York Times、The Washington Post |
+| 航空与交通 | Japan Airlines、United Airlines、Emirates、AirAsia、Hawaiian Airlines |
+| 餐饮与生活品牌 | Starbucks、McDonald's、KFC、Burger King、Coca-Cola、Domino's |
+| 网络与策略标识 | Home、WiFi、Router、Smart、Oversea、Relay、Download、AdBlock |
+| 其他品牌与通用图标 | 心形、通用标识及其他未归类图标 |
 
-图标分类
-分类	收录内容示例
-社交媒体与通讯	Instagram、Facebook、Telegram、WhatsApp、Discord、X、Threads、微信、微博、小红书
-AI 与开发工具	ChatGPT、Claude、Gemini、Grok、GitHub、VS Code
-流媒体与影音	Netflix、YouTube、HBO、Prime Video、Apple TV、Spotify、Twitch、IMDb、TMDB
-科技与互联网服务	Google、Microsoft、Cloudflare、AWS、GCP、NVIDIA、OpenWrt
-电子商务与支付	Amazon、PayPal、Uber Eats
-游戏与游戏平台	Steam、Xbox、PlayStation、Riot Games
-新闻与媒体	CNN、Reuters、The New York Times、The Washington Post
-航空与交通	Japan Airlines、United Airlines、Emirates、AirAsia、Hawaiian Airlines
-餐饮与生活品牌	Starbucks、McDonald's、KFC、Burger King、Coca-Cola、Domino's
-网络与策略标识	Home、WiFi、Router、Smart、Oversea、Relay、Download、AdBlock
-其他品牌与通用图标	心形、通用标识及其他未归类图标
 
 ## 📁 项目地址
 
