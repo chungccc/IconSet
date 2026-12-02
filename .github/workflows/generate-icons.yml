@@ -6,6 +6,7 @@ on:
     branches:
       - main
     paths:
+      - "icons/**"
       - "**/*.png"
       - "**/*.jpg"
       - "**/*.jpeg"

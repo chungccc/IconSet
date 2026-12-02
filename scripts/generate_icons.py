@@ -4,13 +4,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT = ROOT / "chungccicon.json"
-
+ICON_DIR = ROOT / "icons"
 EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 EXCLUDED_DIRS = {".git", ".github", "scripts", "thumbnails"}
 
 icons = []
 
-for path in sorted(ROOT.rglob("*")):
+for path in sorted(ICON_DIR.rglob("*")):
     if not path.is_file() or path == OUTPUT:
         continue
 
