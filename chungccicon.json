@@ -155,6 +155,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/bytedance.png"
     },
     {
+      "name": "capcom",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/capcom.png"
+    },
+    {
       "name": "cathaypacific",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/cathaypacific.png"
     },
@@ -203,12 +207,24 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/download.png"
     },
     {
+      "name": "ea",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/ea.png"
+    },
+    {
       "name": "edge",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/edge.png"
     },
     {
+      "name": "emby",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/emby.png"
+    },
+    {
       "name": "emirates-airlines",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/emirates-airlines.png"
+    },
+    {
+      "name": "epi",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/epi.png"
     },
     {
       "name": "exitrun",
@@ -383,6 +399,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/microsoft-256px.png"
     },
     {
+      "name": "mihoyo",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/mihoyo.png"
+    },
+    {
       "name": "netflix-256px",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/netflix-256px.png"
     },
@@ -465,6 +485,10 @@
     {
       "name": "riotgames",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/riotgames.png"
+    },
+    {
+      "name": "rockstar",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/rockstar.png"
     },
     {
       "name": "rog",
@@ -553,6 +577,10 @@
     {
       "name": "ubereats",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/ubereats.png"
+    },
+    {
+      "name": "ubisoft",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/ubisoft.png"
     },
     {
       "name": "united-airlines",
