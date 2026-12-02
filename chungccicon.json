@@ -3,6 +3,10 @@
   "description": "Personal icon collection",
   "icons": [
     {
+      "name": "1-Flags-fr",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/1-Flags-fr.png"
+    },
+    {
       "name": "141jav",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/141jav.png"
     },
