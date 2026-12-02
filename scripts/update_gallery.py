@@ -106,12 +106,12 @@ def main():
     )
 
     gallery = (
-        "\n\n"
-        f'<p align="center"><strong>已收集图标：{icon_count} 个</strong></p>\n\n'
-        + build_gallery(icons)
-        + "\n\n"
+    "\n\n"
+    f'<h2 align="center">{icon_count}</h2>\n'
+    '<p align="center"><sub>ICONS COLLECTED</sub></p>\n\n'
+    + build_gallery(icons)
+    + "\n\n"
     )
-
     updated = readme[:start] + gallery + readme[end:]
 
     if updated != readme:
