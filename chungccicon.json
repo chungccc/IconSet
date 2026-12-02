@@ -51,6 +51,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/aws.png"
     },
     {
+      "name": "bing",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/bing.png"
+    },
+    {
       "name": "bytedance",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/bytedance.png"
     },
@@ -69,6 +73,14 @@
     {
       "name": "ct",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/ct.png"
+    },
+    {
+      "name": "discord",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/discord.png"
+    },
+    {
+      "name": "discord2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/discord2.png"
     },
     {
       "name": "download",
@@ -191,6 +203,14 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/lcb.png"
     },
     {
+      "name": "linkedin",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/linkedin.png"
+    },
+    {
+      "name": "linkedin2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/linkedin2.png"
+    },
+    {
       "name": "marantz",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/marantz.png"
     },
@@ -221,6 +241,10 @@
     {
       "name": "out",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/out.png"
+    },
+    {
+      "name": "outlook",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/outlook.png"
     },
     {
       "name": "oversea",
@@ -321,6 +345,10 @@
     {
       "name": "united-airlines",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/united-airlines.png"
+    },
+    {
+      "name": "vscode",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/vscode.png"
     },
     {
       "name": "wechat",
