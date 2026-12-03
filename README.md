@@ -1,5 +1,4 @@
 # IconSet
-# IconSet
 
 A personal icon collection designed to enhance the visual appearance of proxy configurations and policy groups. It provides reusable icons for online services, platforms, and custom rules, primarily for use with Stash and other compatible proxy tools.
 
