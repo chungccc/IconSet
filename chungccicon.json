@@ -399,8 +399,24 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-18b.png"
     },
     {
+      "name": "media-4k",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-4k.png"
+    },
+    {
       "name": "media-amazon-prime",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-amazon-prime.png"
+    },
+    {
+      "name": "media-digital-dts-sound",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-digital-dts-sound.png"
+    },
+    {
+      "name": "media-dolby-vision",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-dolby-vision.png"
+    },
+    {
+      "name": "media-dolby",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-dolby.png"
     },
     {
       "name": "media-emby",
@@ -413,6 +429,10 @@
     {
       "name": "media-hbomax",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-hbomax.png"
+    },
+    {
+      "name": "media-imax",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-imax.png"
     },
     {
       "name": "media-imdb",
