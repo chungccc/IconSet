@@ -3,6 +3,10 @@
   "description": "Personal icon collection",
   "icons": [
     {
+      "name": "1-Flags-au",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/1-Flags-au.png"
+    },
+    {
       "name": "1-Flags-ca",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/1-Flags-ca.png"
     },
@@ -13,6 +17,10 @@
     {
       "name": "1-Flags-de",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/1-Flags-de.png"
+    },
+    {
+      "name": "1-Flags-eu",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/1-Flags-eu.png"
     },
     {
       "name": "1-Flags-fr",
@@ -45,6 +53,10 @@
     {
       "name": "1-Flags-my",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/1-Flags-my.png"
+    },
+    {
+      "name": "1-Flags-ru",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/1-Flags-ru.png"
     },
     {
       "name": "1-Flags-sg",
