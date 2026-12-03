@@ -64,7 +64,7 @@ A personal icon collection designed to enhance the visual appearance of proxy co
 
 <!-- ICON-GALLERY:START -->
 
-<h2 align="center">170</h2>
+<h2 align="center">171</h2>
 <p align="center"><sub>ICONS COLLECTED</sub></p>
 
 <table align="center">
@@ -274,29 +274,29 @@ A personal icon collection designed to enhance the visual appearance of proxy co
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-xiaohongshu.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/social-xiaohongshu.png" alt="social-xiaohongshu" title="social-xiaohongshu" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>social-xiaohongshu</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/sony.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/sony.png" alt="sony" title="sony" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>sony</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/speedtest.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/speedtest.png" alt="speedtest" title="speedtest" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>speedtest</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/sponsors.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/sponsors.png" alt="sponsors" title="sponsors" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>sponsors</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ATandT.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ATandT.png" alt="telecom-ATandT" title="telecom-ATandT" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ATandT</sub></td>
-      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-CM.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-CM.png" alt="telecom-CM" title="telecom-CM" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-CM</sub></td>
     </tr>
     <tr>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-CM.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-CM.png" alt="telecom-CM" title="telecom-CM" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-CM</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-CU.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-CU.png" alt="telecom-CU" title="telecom-CU" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-CU</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-HKT2.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-HKT2.png" alt="telecom-HKT2" title="telecom-HKT2" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-HKT2</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-HKTLOGO.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-HKTLOGO.png" alt="telecom-HKTLOGO" title="telecom-HKTLOGO" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-HKTLOGO</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-alibabacloud.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-alibabacloud.png" alt="telecom-alibabacloud" title="telecom-alibabacloud" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-alibabacloud</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-cloudflare.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-cloudflare.png" alt="telecom-cloudflare" title="telecom-cloudflare" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-cloudflare</sub></td>
-      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ct.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ct.png" alt="telecom-ct" title="telecom-ct" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ct</sub></td>
     </tr>
     <tr>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ct.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ct.png" alt="telecom-ct" title="telecom-ct" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ct</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-hkbn.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-hkbn.png" alt="telecom-hkbn" title="telecom-hkbn" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-hkbn</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ntt.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ntt.png" alt="telecom-ntt" title="telecom-ntt" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ntt</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-softbank.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-softbank.png" alt="telecom-softbank" title="telecom-softbank" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-softbank</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/vscode.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/vscode.png" alt="vscode" title="vscode" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>vscode</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/wifi.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/wifi.png" alt="wifi" title="wifi" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>wifi</sub></td>
-      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/window2.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/window2.png" alt="window2" title="window2" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>window2</sub></td>
     </tr>
     <tr>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/window2.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/window2.png" alt="window2" title="window2" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>window2</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/xiaomi.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/xiaomi.png" alt="xiaomi" title="xiaomi" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>xiaomi</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/yamaha.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/yamaha.png" alt="yamaha" title="yamaha" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>yamaha</sub></td>
-      <td></td>
       <td></td>
       <td></td>
       <td></td>
