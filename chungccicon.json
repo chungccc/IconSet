@@ -379,6 +379,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/lcb.png"
     },
     {
+      "name": "line",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/line.png"
+    },
+    {
       "name": "linkedin",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/linkedin.png"
     },
@@ -527,6 +531,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/smart2.png"
     },
     {
+      "name": "snapchat",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/snapchat.png"
+    },
+    {
       "name": "softbank",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/softbank.png"
     },
@@ -597,10 +605,6 @@
     {
       "name": "united-airlines",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/united-airlines.png"
-    },
-    {
-      "name": "usa",
-      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/usa.png"
     },
     {
       "name": "vscode",
