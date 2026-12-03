@@ -119,6 +119,14 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/ai-grok.png"
     },
     {
+      "name": "airline-air-canada",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-air-canada.png"
+    },
+    {
+      "name": "airline-air-china",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-air-china.png"
+    },
+    {
       "name": "airline-airasia",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-airasia.png"
     },
@@ -129,6 +137,14 @@
     {
       "name": "airline-cathaypacific",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-cathaypacific.png"
+    },
+    {
+      "name": "airline-china-airlines",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-china-airlines.png"
+    },
+    {
+      "name": "airline-eastern",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-eastern.png"
     },
     {
       "name": "airline-emirates",
@@ -153,6 +169,10 @@
     {
       "name": "airline-singaporeairlines",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-singaporeairlines.png"
+    },
+    {
+      "name": "airline-southern",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/airline-southern.png"
     },
     {
       "name": "airline-turkish",
