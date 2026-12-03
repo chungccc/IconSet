@@ -64,7 +64,7 @@ A personal icon collection designed to enhance the visual appearance of proxy co
 
 <!-- ICON-GALLERY:START -->
 
-<h2 align="center">182</h2>
+<h2 align="center">185</h2>
 <p align="center"><sub>ICONS COLLECTED</sub></p>
 
 <table align="center">
@@ -299,22 +299,22 @@ A personal icon collection designed to enhance the visual appearance of proxy co
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-HKTLOGO.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-HKTLOGO.png" alt="telecom-HKTLOGO" title="telecom-HKTLOGO" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-HKTLOGO</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-alibabacloud.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-alibabacloud.png" alt="telecom-alibabacloud" title="telecom-alibabacloud" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-alibabacloud</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-cloudflare.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-cloudflare.png" alt="telecom-cloudflare" title="telecom-cloudflare" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-cloudflare</sub></td>
-      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ct.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ct.png" alt="telecom-ct" title="telecom-ct" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ct</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-comcast.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-comcast.png" alt="telecom-comcast" title="telecom-comcast" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-comcast</sub></td>
     </tr>
     <tr>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ct.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ct.png" alt="telecom-ct" title="telecom-ct" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ct</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-hkbn.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-hkbn.png" alt="telecom-hkbn" title="telecom-hkbn" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-hkbn</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-kddi.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-kddi.png" alt="telecom-kddi" title="telecom-kddi" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-kddi</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ntt.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ntt.png" alt="telecom-ntt" title="telecom-ntt" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ntt</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-orange.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-orange.png" alt="telecom-orange" title="telecom-orange" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-orange</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-softbank.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-softbank.png" alt="telecom-softbank" title="telecom-softbank" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-softbank</sub></td>
+    </tr>
+    <tr>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/vscode.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/vscode.png" alt="vscode" title="vscode" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>vscode</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/wifi.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/wifi.png" alt="wifi" title="wifi" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>wifi</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/window2.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/window2.png" alt="window2" title="window2" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>window2</sub></td>
-    </tr>
-    <tr>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/xiaomi.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/xiaomi.png" alt="xiaomi" title="xiaomi" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>xiaomi</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/yamaha.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/yamaha.png" alt="yamaha" title="yamaha" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>yamaha</sub></td>
-      <td></td>
-      <td></td>
-      <td></td>
       <td></td>
     </tr>
   </tbody>

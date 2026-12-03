@@ -695,6 +695,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-cloudflare.png"
     },
     {
+      "name": "telecom-comcast",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-comcast.png"
+    },
+    {
       "name": "telecom-ct",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ct.png"
     },
@@ -703,8 +707,16 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-hkbn.png"
     },
     {
+      "name": "telecom-kddi",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-kddi.png"
+    },
+    {
       "name": "telecom-ntt",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ntt.png"
+    },
+    {
+      "name": "telecom-orange",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-orange.png"
     },
     {
       "name": "telecom-softbank",
