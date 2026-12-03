@@ -267,6 +267,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/game-capcom.png"
     },
     {
+      "name": "game-csgo",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/game-csgo.png"
+    },
+    {
       "name": "game-ea",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/game-ea.png"
     },
@@ -279,8 +283,16 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/game-mihoyo.png"
     },
     {
+      "name": "game-overwatch",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/game-overwatch.png"
+    },
+    {
       "name": "game-playstation",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/game-playstation.png"
+    },
+    {
+      "name": "game-pubg",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/game-pubg.png"
     },
     {
       "name": "game-riotgames",
@@ -637,6 +649,10 @@
     {
       "name": "social-xiaohongshu",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-xiaohongshu.png"
+    },
+    {
+      "name": "social-zhihu",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-zhihu.png"
     },
     {
       "name": "sony",
