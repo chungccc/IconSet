@@ -63,7 +63,7 @@ A personal icon collection designed to enhance the visual appearance of proxy co
 
 <!-- ICON-GALLERY:START -->
 
-<h2 align="center">208</h2>
+<h2 align="center">214</h2>
 <p align="center"><sub>ICONS COLLECTED</sub></p>
 
 <table align="center">
@@ -336,6 +336,14 @@ A personal icon collection designed to enhance the visual appearance of proxy co
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-ntt.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-ntt.png" alt="telecom-ntt" title="telecom-ntt" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-ntt</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-orange.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-orange.png" alt="telecom-orange" title="telecom-orange" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-orange</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-softbank.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-softbank.png" alt="telecom-softbank" title="telecom-softbank" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-softbank</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-tencentcloud.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/telecom-tencentcloud.png" alt="telecom-tencentcloud" title="telecom-tencentcloud" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>telecom-tencentcloud</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/tour-airbnb.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/tour-airbnb.png" alt="tour-airbnb" title="tour-airbnb" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>tour-airbnb</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/tour-trip.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/tour-trip.png" alt="tour-trip" title="tour-trip" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>tour-trip</sub></td>
+    </tr>
+    <tr>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/trade-binance.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/trade-binance.png" alt="trade-binance" title="trade-binance" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>trade-binance</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/trade-kraken.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/trade-kraken.png" alt="trade-kraken" title="trade-kraken" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>trade-kraken</sub></td>
+      <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/trade-okx.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/trade-okx.png" alt="trade-okx" title="trade-okx" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>trade-okx</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/uber.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/uber.png" alt="uber" title="uber" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>uber</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/vscode.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/vscode.png" alt="vscode" title="vscode" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>vscode</sub></td>
       <td align="center" valign="middle"><a href="https://raw.githubusercontent.com/chungccc/IconSet/main/icons/wifi.png"><img src="https://raw.githubusercontent.com/chungccc/IconSet/main/thumbnails/wifi.png" alt="wifi" title="wifi" width="64" height="64" style="object-fit:contain;" /></a><br /><sub>wifi</sub></td>
