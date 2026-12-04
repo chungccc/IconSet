@@ -227,6 +227,14 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/bing.png"
     },
     {
+      "name": "costco",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/costco.png"
+    },
+    {
+      "name": "docker",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/docker.png"
+    },
+    {
       "name": "download",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/download.png"
     },
@@ -439,6 +447,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-4k.png"
     },
     {
+      "name": "media-4k2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-4k2.png"
+    },
+    {
       "name": "media-amazon-prime",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-amazon-prime.png"
     },
@@ -503,6 +515,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-tiktok.png"
     },
     {
+      "name": "media-tiktok2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-tiktok2.png"
+    },
+    {
       "name": "media-tmdb",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-tmdb.png"
     },
@@ -543,6 +559,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/news-thewashingtonpost.png"
     },
     {
+      "name": "nike-run",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/nike-run.png"
+    },
+    {
       "name": "nvidia",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/nvidia.png"
     },
@@ -577,6 +597,10 @@
     {
       "name": "router",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/router.png"
+    },
+    {
+      "name": "shopee",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/shopee.png"
     },
     {
       "name": "smart",
@@ -671,8 +695,16 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-whatsapp2.png"
     },
     {
+      "name": "social-whatsapp3",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-whatsapp3.png"
+    },
+    {
       "name": "social-x",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-x.png"
+    },
+    {
+      "name": "social-x2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-x2.png"
     },
     {
       "name": "social-xiaohongshu",
@@ -681,6 +713,14 @@
     {
       "name": "social-zhihu",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-zhihu.png"
+    },
+    {
+      "name": "social-zoom",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-zoom.png"
+    },
+    {
+      "name": "social-zoom2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-zoom2.png"
     },
     {
       "name": "sony",
@@ -767,6 +807,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/telecom-softbank.png"
     },
     {
+      "name": "uber",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/uber.png"
+    },
+    {
       "name": "vscode",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/vscode.png"
     },
@@ -781,6 +825,10 @@
     {
       "name": "xiaomi",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/xiaomi.png"
+    },
+    {
+      "name": "yahoo-icon-logo-purple-exclamation-mark-modern-design",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/yahoo-icon-logo-purple-exclamation-mark-modern-design.png"
     },
     {
       "name": "yamaha",
