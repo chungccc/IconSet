@@ -227,14 +227,6 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/bing.png"
     },
     {
-      "name": "bytedance",
-      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/bytedance.png"
-    },
-    {
-      "name": "cnn",
-      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/cnn.png"
-    },
-    {
       "name": "download",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/download.png"
     },
@@ -499,6 +491,10 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-pornhub.png"
     },
     {
+      "name": "media-pornhub2",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-pornhub2.png"
+    },
+    {
       "name": "media-spotify",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/media-spotify.png"
     },
@@ -529,6 +525,10 @@
     {
       "name": "microsoft",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/microsoft.png"
+    },
+    {
+      "name": "news-cnn",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/news-cnn.png"
     },
     {
       "name": "news-newyorktimes",
@@ -585,6 +585,10 @@
     {
       "name": "smart2",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/smart2.png"
+    },
+    {
+      "name": "social-bytedance",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/social-bytedance.png"
     },
     {
       "name": "social-discord",
