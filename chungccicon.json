@@ -231,8 +231,16 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/bing.png"
     },
     {
+      "name": "code",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/code.png"
+    },
+    {
       "name": "costco",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/costco.png"
+    },
+    {
+      "name": "cpu",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/cpu.png"
     },
     {
       "name": "docker",
@@ -603,8 +611,16 @@
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/relay2.png"
     },
     {
+      "name": "reload",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/reload.png"
+    },
+    {
       "name": "router",
       "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/router.png"
+    },
+    {
+      "name": "server",
+      "url": "https://raw.githubusercontent.com/chungccc/IconSet/main/icons/server.png"
     },
     {
       "name": "shopee",
